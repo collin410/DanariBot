@@ -1,0 +1,198 @@
+date,company,outcome,reason,contact_page,filled_screenshot,submitted_screenshot,first_name,last_name,full_name,email,phone,company_field,job_title,website,message,dropdown,ppc_checkbox
+2026-07-07,Direct Online Marketing,error,"page.waitForTimeout: Target page, context or browser has been closed",https://www.directom.com/contact-us/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Search Engines Marketer,error,"elementHandle.evaluate: Target page, context or browser has been closed",https://searchenginesmarketer.com/contact/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,LYFE Marketing,error,"page.screenshot: Target page, context or browser has been closed
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+",https://www.lyfemarketing.com/contact-us?utm_source=top_banner&utm_medium=website&utm_campaign=limited_availability,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,White Shark Media,error,"page.waitForTimeout: Target page, context or browser has been closed",https://www.whitesharkmedia.com/contact-us/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,JumpFly,error,"elementHandle.evaluate: Target page, context or browser has been closed",https://www.jumpfly.com/contact/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Black Propeller,error,"page.screenshot: Target page, context or browser has been closed
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+",https://blackpropeller.com/contact/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Logical Position,error,"page.waitForTimeout: Target page, context or browser has been closed",https://www.logicalposition.com/contact,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,The Media Captain,error,"page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - navigating to ""https://www.themediacaptain.com/contact/"", waiting until ""domcontentloaded""[22m
+",https://www.themediacaptain.com/contact/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Top Growth Marketing,error,"elementHandle.evaluate: Target page, context or browser has been closed",https://topgrowthmarketing.com/contact/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Direct Online Marketing,failed,no thank-you detected,https://www.directom.com/contact-us/,smart-filled-direct-online-marketing.png,,yes,yes,missing,yes,yes,yes,missing,yes,yes,missing,missing
+2026-07-07,Search Engines Marketer,failed,no thank-you detected,https://searchenginesmarketer.com/contact/,smart-filled-search-engines-marketer.png,,missing,missing,missing,yes,yes,yes,missing,yes,missing,yes,missing
+2026-07-07,LYFE Marketing,submitted,thank-you detected,https://www.lyfemarketing.com/contact-us?utm_source=top_banner&utm_medium=website&utm_campaign=limited_availability,smart-filled-lyfe-marketing.png,submitted-lyfe-marketing.png,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,White Shark Media,submitted,thank-you detected,https://www.whitesharkmedia.com/contact-us/,smart-filled-white-shark-media.png,submitted-white-shark-media.png,missing,missing,yes,yes,missing,missing,missing,yes,yes,missing,missing
+2026-07-07,JumpFly,submitted,thank-you detected,https://www.jumpfly.com/contact/,smart-filled-jumpfly.png,submitted-jumpfly.png,yes,yes,failed,yes,yes,yes,missing,yes,yes,yes,missing
+2026-07-07,Black Propeller,failed,no thank-you detected,https://blackpropeller.com/contact/,smart-filled-black-propeller.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Logical Position,failed,no thank-you detected,https://www.logicalposition.com/contact,smart-filled-logical-position.png,,yes,yes,missing,yes,yes,missing,missing,yes,missing,missing,missing
+2026-07-07,The Media Captain,submitted,thank-you detected,https://www.themediacaptain.com/contact/,smart-filled-the-media-captain.png,submitted-the-media-captain.png,yes,yes,missing,yes,yes,yes,yes,yes,missing,failed,missing
+2026-07-07,Top Growth Marketing,submitted,thank-you detected,https://topgrowthmarketing.com/contact/,smart-filled-top-growth-marketing.png,submitted-top-growth-marketing.png,missing,missing,yes,yes,yes,missing,missing,yes,yes,yes,missing
+2026-07-07,Drastic Digital,,website broken,https://www.drasticdigital.com/#contact,v2-filled-drastic-digital.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,D&D SEO Services,,website broken,https://dndseoservices.com/contact-us/,v2-filled-d-d-seo-services.png,,missing,missing,missing,yes,yes,yes,missing,missing,missing,yes,missing
+2026-07-07,The Digital Edge,,form would not submit,https://www.thedigitaledge.com/get-in-touch/,v2-filled-the-digital-edge.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Digital Resource,,form would not submit,https://www.yourdigitalresource.com/contact-us,v2-filled-digital-resource.png,,yes,yes,missing,yes,yes,missing,missing,missing,missing,missing,missing
+2026-07-07,Digital Silk,,form filled incorrectly,https://www.digitalsilk.com/contact/,v2-filled-digital-silk.png,,missing,missing,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-07,DigiSphere Marketing,,form filled incorrectly,https://www.digispheremarketing.com/contact/,v2-filled-digisphere-marketing.png,,yes,yes,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-07,Digital Brew,,form filled incorrectly,https://www.digitalbrew.com/contact-us/,v2-filled-digital-brew.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Digital Space Marketing,,form filled incorrectly,https://digitalspacemarketing.com/contact-us/,v2-filled-digital-space-marketing.png,,missing,missing,missing,yes,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Drastic Digital,,skipped for now,https://www.drasticdigital.com/#contact,v2-filled-drastic-digital.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,D&D SEO Services,,"page.screenshot: Target page, context or browser has been closed",https://dndseoservices.com/contact-us/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,The Digital Edge,,skipped for now,https://www.thedigitaledge.com/get-in-touch/,v2-filled-the-digital-edge.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Digital Resource,,"page.screenshot: Target page, context or browser has been closed",https://www.yourdigitalresource.com/contact-us,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Digital Silk,,manual confirmation,https://www.digitalsilk.com/contact/,v2-filled-digital-silk.png,v2-submitted-digital-silk.png,missing,missing,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-07,DigiSphere Marketing,,manual confirmation,https://www.digispheremarketing.com/contact/,v2-filled-digisphere-marketing.png,v2-submitted-digisphere-marketing.png,yes,yes,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-07,Digital Brew,,"page.screenshot: Target page, context or browser has been closed",https://www.digitalbrew.com/contact-us/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-07,Digital Space Marketing,,"page.waitForTimeout: Target page, context or browser has been closed",https://digitalspacemarketing.com/contact-us/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,HawkSEM,,"page.waitForTimeout: Target page, context or browser has been closed",https://hawksem.com/contact-us/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Directive Consulting,,"page.waitForTimeout: Target page, context or browser has been closed",https://directiveconsulting.com/verticals/industrial/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Mammoth Web Solutions,,form would not submit,https://supra.marketing/contact,v2-filled-mammoth-web-solutions.png,,missing,missing,missing,yes,missing,missing,missing,missing,missing,yes,missing
+2026-07-08,MarketKeep,,skipped for now,https://marketkeep.com/contact-us/,v2-filled-marketkeep.png,,missing,missing,missing,yes,yes,missing,missing,yes,yes,missing,missing
+2026-07-08,Maverick Web Marketing,,skipped for now,https://www.maverickwebmarketing.com/contact-us,v2-filled-maverick-web-marketing.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,McKay Advertising + Activation,,manual confirmation,https://www.mckayadvertising.com/contact-us/,v2-filled-mckay-advertising---activation.png,v2-submitted-mckay-advertising---activation.png,missing,missing,yes,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,MDG Advertising,,website broken,https://www.mdgsolutions.com/contact/,v2-filled-mdg-advertising.png,,yes,missing,missing,missing,missing,missing,missing,missing,missing,yes,missing
+2026-07-08,Media Components,,manual confirmation,https://mediacomponents.com/contact-us/,v2-filled-media-components.png,v2-submitted-media-components.png,missing,missing,yes,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,Media Giant Design,,website broken,https://www.mediagiantdesign.com/help-center/,v2-filled-media-giant-design.png,,missing,missing,missing,yes,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Mercury New Media,,website broken,https://mercuryworks.com/contact-us,v2-filled-mercury-new-media.png,,yes,yes,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,MESH Interactive Agency,,form would not submit,https://www.hugedomains.com/contact.cfm,v2-filled-mesh-interactive-agency.png,,missing,missing,missing,yes,yes,missing,missing,missing,yes,missing,missing
+2026-07-08,Miami SEO Nerdz,,form would not submit,https://miamiseonerdz.com/contact-us/,v2-filled-miami-seo-nerdz.png,,missing,missing,missing,yes,yes,missing,missing,yes,yes,yes,missing
+2026-07-08,Mighty Fine Design Co.,,form filled incorrectly,https://mightyfinedesign.co/contact-mighty-fine-co-creative-agency/,v2-filled-mighty-fine-design-co-.png,,missing,missing,yes,yes,missing,yes,missing,missing,missing,missing,missing
+2026-07-08,Miller Ad Agency,,"page.screenshot: Target page, context or browser has been closed",https://milleradagency.com/contact/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,MIR Digital Solutions,,"page.screenshot: Target page, context or browser has been closed",https://mirdigitalsolutions.com/contact-us,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Momentum Consulting Corporation,,"page.screenshot: Target page, context or browser has been closed",https://www.cgi.com/us/en-us/contact,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,MoreVisibility,,"page.screenshot: Target page, context or browser has been closed",https://www.morevisibility.com/contact-us/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Moving Minds,,"page.screenshot: Target page, context or browser has been closed",https://movingminds.io/about-fractional-marketing-agency/partners/,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Mammoth Web Solutions,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,MarketKeep,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Marketing Matters,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Maverick Web Marketing,,website broken or wrong contact page,https://www.maverickwebmarketing.com/contact-us,v4-filled-maverick-web-marketing.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,McKay Advertising + Activation,,manual confirmation,https://www.mckayadvertising.com/contact-us/,v4-filled-mckay-advertising---activation.png,v4-submitted-mckay-advertising---activation.png,missing,missing,yes,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,MDG Advertising,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Media Components,,manual confirmation,https://mediacomponents.com/contact-us/,v4-filled-media-components.png,v4-submitted-media-components.png,missing,missing,yes,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,Media Giant Design,,form would not submit,https://www.mediagiantdesign.com/help-center/,v4-filled-media-giant-design.png,,missing,missing,missing,yes,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Media Mix Marketing,,"page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mediamixmarketing.com/
+Call log:
+[2m  - navigating to ""https://mediamixmarketing.com/"", waiting until ""domcontentloaded""[22m
+",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Mediagistic,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Mercury New Media,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,MESH Interactive Agency,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Miami SEO Company,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Miami SEO Nerdz,,skipped for now,https://miamiseonerdz.com/contact-us/,v4-filled-miami-seo-nerdz.png,,missing,missing,missing,yes,yes,missing,missing,yes,yes,yes,missing
+2026-07-08,Mighty Fine Design Co.,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Miller Ad Agency,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,MIR Digital Solutions,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Momentum Consulting Corporation,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,MoreVisibility,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Moving Minds,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Mammoth Web Solutions,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,MarketKeep,,manual confirmation,https://marketkeep.com/contact-us/,v5-filled-marketkeep.png,v5-submitted-marketkeep.png,missing,missing,missing,yes,yes,missing,missing,yes,yes,missing,missing
+2026-07-08,Marketing Matters,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Maverick Web Marketing,,form would not submit,https://www.maverickwebmarketing.com/contact-us,v5-filled-maverick-web-marketing.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Nextiny Marketing,,captcha failed,https://www.nextinymarketing.com/contact,v5-filled-nextiny-marketing.png,,yes,yes,missing,yes,yes,yes,missing,yes,yes,yes,missing
+2026-07-08,Next Horizon,,form filled incorrectly,https://www.nexthorizon.net/get-in-touch/,v5-filled-next-horizon.png,,missing,missing,yes,yes,yes,yes,missing,missing,missing,yes,missing
+2026-07-08,Neuelane,,manual confirmation,https://neuelane.com/contact,v5-filled-neuelane.png,v5-submitted-neuelane.png,yes,yes,missing,yes,yes,missing,missing,yes,yes,yes,missing
+2026-07-08,Neighborhood Nerds,,form would not submit,https://neighborhoodnerds.com/contact/,v5-filled-neighborhood-nerds.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Nika Digital Agency,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://nikadigitalagency.com/
+Call log:
+[2m  - navigating to ""https://nikadigitalagency.com/"", waiting until ""domcontentloaded""[22m
+",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,NuKind Digital,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Nubrand Marketing,,form filled incorrectly,https://nubrandmarketing.com/contacts/,v5-filled-nubrand-marketing.png,,missing,missing,yes,yes,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,NexGen Marketing,,No valid same-domain contact page found,,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Nifty Marketing,,form would not submit,https://niftymarketing.com/contact/,v5-filled-nifty-marketing.png,,yes,yes,missing,yes,yes,yes,missing,yes,missing,yes,missing
+2026-07-08,North Star Inbound,,form would not submit,https://www.northstarinbound.com/contact/,v5-filled-north-star-inbound.png,,yes,yes,missing,yes,missing,yes,missing,missing,missing,yes,missing
+2026-07-08,Nextiny Marketing,,website broken or wrong contact page,https://www.nextinymarketing.com/contact,v6-filled-nextiny-marketing.png,,yes,yes,missing,yes,yes,yes,missing,yes,yes,yes,missing
+2026-07-08,Next Horizon,,manual confirmation,https://www.nexthorizon.net/get-in-touch/,v6-filled-next-horizon.png,v6-submitted-next-horizon.png,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Neighborhood Nerds,,skipped for now,https://neighborhoodnerds.com/contact/,v6-filled-neighborhood-nerds.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Nika Digital Agency,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://nikadigitalagency.com/
+Call log:
+[2m  - navigating to ""https://nikadigitalagency.com/"", waiting until ""domcontentloaded""[22m
+",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Nubrand Marketing,,manual confirmation,https://nubrandmarketing.com/contacts/,v6-filled-nubrand-marketing.png,v6-submitted-nubrand-marketing.png,missing,missing,yes,yes,missing,missing,missing,yes,yes,missing,missing
+2026-07-08,Nifty Marketing,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,North Star Inbound,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,5WPR,,website broken or wrong contact page,https://www.5wpr.com/contactus/,v6-filled-5wpr.png,,missing,missing,missing,yes,yes,yes,yes,yes,yes,yes,missing
+2026-07-08,BerlinRosen,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Ruder Finn,,captcha failed,https://ruderfinn.com/contact/,v6-filled-ruder-finn.png,,yes,yes,missing,yes,missing,yes,yes,missing,yes,yes,missing
+2026-07-08,FINN Partners,,captcha failed,https://www.finnpartners.com/contact-us/,v6-filled-finn-partners.png,,yes,yes,missing,yes,yes,missing,missing,missing,yes,yes,missing
+2026-07-08,Rubenstein Public Relations,,manual confirmation,https://www.rubensteinpr.com/contact/,v6-filled-rubenstein-public-relations.png,v6-submitted-rubenstein-public-relations.png,missing,missing,yes,yes,yes,missing,missing,missing,yes,missing,missing
+2026-07-08,Rubenstein,,website broken or wrong contact page,https://rubenstein.com/contact,v6-filled-rubenstein.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,DKC,,manual confirmation,https://dkcnews.com/contact/,v6-filled-dkc.png,v6-submitted-dkc.png,yes,missing,missing,yes,failed,yes,yes,yes,yes,missing,missing
+2026-07-08,Kaplow Communications,,form would not submit,https://www.kaplow.com/contact,v6-filled-kaplow-communications.png,,yes,yes,missing,yes,missing,yes,missing,missing,yes,missing,missing
+2026-07-08,MikeWorldWide,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,KCSA Strategic Communications,,captcha failed,https://www.kcsa.com/contact/,v6-filled-kcsa-strategic-communications.png,,missing,yes,missing,yes,missing,missing,missing,missing,yes,missing,missing
+2026-07-08,Peppercomm,,manual confirmation,https://www.peppercomm.com/contact-us/,v6-filled-peppercomm.png,v6-submitted-peppercomm.png,yes,yes,missing,yes,missing,yes,yes,missing,yes,missing,missing
+2026-07-08,Channel V Media,,manual confirmation,https://channelvmedia.com/contact/,v6-filled-channel-v-media.png,v6-submitted-channel-v-media.png,yes,yes,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,JConnelly,,manual confirmation,https://www.jconnelly.com/contact,v6-filled-jconnelly.png,v6-submitted-jconnelly.png,missing,missing,yes,yes,missing,yes,missing,missing,yes,missing,missing
+2026-07-08,SourceCode Communications,,captcha failed,https://sourcecodecommunications.com/who-we-help/,v6-filled-sourcecode-communications.png,,missing,missing,missing,yes,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Crenshaw Communications,,form would not submit,https://crenshawcomm.com/contact/,v6-filled-crenshaw-communications.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Stanton Public Relations & Marketing,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Prosek Partners,,manual confirmation,https://www.prosek.com/contact-us/,v6-filled-prosek-partners.png,v6-submitted-prosek-partners.png,yes,missing,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,Bospar,,manual confirmation,https://bospar.com/contact,v6-filled-bospar.png,v6-submitted-bospar.png,missing,missing,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,Hotwire Global,,manual confirmation,https://www.hotwireglobal.com/contact/,v6-filled-hotwire-global.png,v6-submitted-hotwire-global.png,yes,yes,missing,yes,missing,yes,yes,missing,yes,yes,missing
+2026-07-08,Zeno Group,,form would not submit,https://www.zenogroup.com/contact,v6-filled-zeno-group.png,,yes,yes,missing,yes,yes,yes,yes,missing,yes,yes,missing
+2026-07-08,Edelman,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Burson,,form would not submit,https://www.bursonglobal.com/contact,v6-filled-burson.png,,yes,yes,missing,yes,yes,yes,yes,yes,missing,missing,missing
+2026-07-08,Hill & Knowlton,,manual confirmation,https://hillandknowlton.com/contact,v6-filled-hill---knowlton.png,v6-submitted-hill---knowlton.png,missing,missing,yes,yes,missing,yes,missing,missing,yes,missing,missing
+2026-07-08,FleishmanHillard,,manual confirmation,https://fleishmanhillard.com/contact/,v6-filled-fleishmanhillard.png,v6-submitted-fleishmanhillard.png,yes,yes,missing,yes,missing,missing,missing,missing,yes,missing,missing
+2026-07-08,Ogilvy PR,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,APCO Worldwide,,form filled incorrectly,https://apcoworldwide.com/#,v6-filled-apco-worldwide.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,FGS Global,,form filled incorrectly,https://fgsglobal.com/contact-us,v6-filled-fgs-global.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Joele Frank,,manual confirmation,https://www.joelefrank.com/contact-us,v6-filled-joele-frank.png,v6-submitted-joele-frank.png,yes,yes,missing,yes,missing,yes,yes,missing,yes,missing,missing
+2026-07-08,Sloane & Company,,form would not submit,https://sloanepr.com/capabilities,v6-filled-sloane---company.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Gladstone Place Partners,,captcha failed,https://www.gladstoneplace.com/contact/,v6-filled-gladstone-place-partners.png,,yes,yes,missing,yes,missing,yes,missing,missing,missing,missing,missing
+2026-07-08,ICR,,manual confirmation,https://icrinc.com/contact/,v6-filled-icr.png,v6-submitted-icr.png,yes,yes,missing,yes,yes,yes,missing,missing,yes,yes,missing
+2026-07-08,Gasthalter & Co.,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,SKDK,,manual confirmation,https://skdknick.com/contact/,v6-filled-skdk.png,v6-submitted-skdk.png,yes,yes,missing,yes,yes,missing,missing,missing,yes,missing,missing
+2026-07-08,Global Strategy Group,,manual confirmation,https://globalstrategygroup.com/get-in-touch/,v6-filled-global-strategy-group.png,v6-submitted-global-strategy-group.png,missing,missing,yes,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,Anat Gerstein,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Marino,,manual confirmation,https://marinopr.com/contact,v6-filled-marino.png,v6-submitted-marino.png,yes,yes,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,HeraldPR,,"page.goto: net::ERR_CERT_DATE_INVALID at https://heraldpr.com/
+Call log:
+[2m  - navigating to ""https://heraldpr.com/"", waiting until ""domcontentloaded""[22m
+",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Goldman McCormick PR,,manual confirmation,https://goldmanmccormick.com/contact/,v6-filled-goldman-mccormick-pr.png,v6-submitted-goldman-mccormick-pr.png,yes,yes,missing,yes,missing,missing,missing,missing,yes,yes,missing
+2026-07-08,AMP3 PR,,manual confirmation,https://amp3pr.com/contact-amp3-public-relations/,v6-filled-amp3-pr.png,v6-submitted-amp3-pr.png,missing,missing,yes,yes,missing,missing,missing,yes,yes,missing,missing
+2026-07-08,BPM-PR Firm,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Beautiful Planning Marketing & PR,,"page.waitForTimeout: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,The Door,,form would not submit,https://thedooronline.com/contact,v6-filled-the-door.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,LaForce,,form would not submit,https://laforce.nyc/contact/,v6-filled-laforce.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Factory PR,,manual confirmation,https://www.factorypr.com/contact/,v6-filled-factory-pr.png,v6-submitted-factory-pr.png,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,KCD,,form would not submit,https://www.kcdworldwide.com/#,v6-filled-kcd.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Karla Otto,,form would not submit,https://karlaotto.com/contacts,v6-filled-karla-otto.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,The Krupp Group,,form would not submit,https://kruppgroup.com/pages/contact,v6-filled-the-krupp-group.png,,missing,missing,yes,yes,yes,yes,missing,missing,missing,missing,missing
+2026-07-08,Magrino,,manual confirmation,https://www.magrinopr.com/company/contact-magrino-pr/,v6-filled-magrino.png,v6-submitted-magrino.png,missing,missing,yes,yes,yes,missing,missing,missing,yes,missing,missing
+2026-07-08,Quinn PR,,form would not submit,https://quinn.pr/contact/,v6-filled-quinn-pr.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Lou Hammond Group,,form would not submit,https://louhammond.com/contact,v6-filled-lou-hammond-group.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,LDPR,,form would not submit,https://www.ldpr.com/contactus,v6-filled-ldpr.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Baltz & Company,,manual confirmation,https://www.baltzco.com/contact,v6-filled-baltz---company.png,v6-submitted-baltz---company.png,yes,yes,missing,yes,missing,missing,missing,missing,yes,missing,missing
+2026-07-08,EVINS Communications,,form would not submit,https://evins.com/contact/,v6-filled-evins-communications.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,J Public Relations,,manual confirmation,https://jpublicrelations.com/contact-us/,v6-filled-j-public-relations.png,v6-submitted-j-public-relations.png,yes,yes,failed,yes,yes,yes,missing,yes,yes,failed,missing
+2026-07-08,The Brandman Agency,,website broken or wrong contact page,https://www.brandmanagency.com/contact,v6-filled-the-brandman-agency.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Geoffrey Weill Associates,,manual confirmation,https://geoffreyweill.com/contact-us/,v6-filled-geoffrey-weill-associates.png,v6-submitted-geoffrey-weill-associates.png,yes,yes,missing,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,Development Counsellors International,,form would not submit,https://aboutdci.com/get-in-touch/,v6-filled-development-counsellors-international.png,,yes,yes,missing,yes,missing,yes,missing,missing,yes,missing,missing
+2026-07-08,Zapwater Communications,,manual confirmation,https://www.zapwater.com/contact,v6-filled-zapwater-communications.png,v6-submitted-zapwater-communications.png,yes,yes,missing,yes,missing,missing,missing,missing,yes,missing,missing
+2026-07-08,Cognito Media,,form filled incorrectly,https://cognitomedia.com/contact-us/,v6-filled-cognito-media.png,,yes,yes,missing,yes,yes,yes,missing,missing,yes,yes,missing
+2026-07-08,Aspectus Group,,captcha failed,https://www.aspectusgroup.com/contact,v6-filled-aspectus-group.png,,yes,yes,missing,yes,missing,yes,missing,missing,yes,yes,missing
+2026-07-08,Vested,,"page.screenshot: Target page, context or browser has been closed",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Articulate Communications,,manual confirmation,https://www.articulatecomms.com/#contact,v6-filled-articulate-communications.png,v6-submitted-articulate-communications.png,missing,missing,yes,yes,yes,yes,missing,missing,yes,missing,missing
+2026-07-08,Mission North,,form would not submit,https://www.missionnorth.com/contact,v6-filled-mission-north.png,,yes,yes,missing,yes,yes,yes,yes,missing,yes,yes,missing
+2026-07-08,Sparkpr,,form would not submit,https://sparkpr.com/expertise/ai,v6-filled-sparkpr.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Walker Sands,,manual confirmation,https://www.walkersands.com/contact/,v6-filled-walker-sands.png,v6-submitted-walker-sands.png,yes,yes,missing,yes,yes,yes,yes,yes,yes,missing,missing
+2026-07-08,Diffusion PR,,captcha failed,https://diffusionpr.com/contact/,v6-filled-diffusion-pr.png,,missing,missing,missing,yes,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,PAN Communications,,captcha failed,https://www.pancommunications.com/contact/,v6-filled-pan-communications.png,,yes,yes,missing,yes,missing,yes,missing,missing,yes,yes,missing
+2026-07-08,Reputation Rhino,,captcha failed,https://www.reputationrhino.com/contact-us/,v6-filled-reputation-rhino.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Sure Oak,,captcha failed,https://sureoak.com/contact,v6-filled-sure-oak.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,SEO Image,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.seoimage.com/
+Call log:
+[2m  - navigating to ""https://www.seoimage.com/"", waiting until ""domcontentloaded""[22m
+",,,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Coinbound,,form would not submit,https://coinbound.io/contact/,v6-filled-coinbound.png,,yes,yes,missing,yes,yes,missing,missing,yes,missing,yes,missing
+2026-07-08,Zerotrillion,,form would not submit,https://zerotrillion.com/contact/,v6-filled-zerotrillion.png,,missing,missing,yes,yes,yes,missing,missing,missing,yes,missing,missing
+2026-07-08,Bastion Agency,,form would not submit,https://bastionagency.com/contact/,v6-filled-bastion-agency.png,,missing,missing,missing,yes,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,PR Newswire,,form filled incorrectly,https://www.prnewswire.com/#mm-panel-contact,v6-filled-pr-newswire.png,,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing,missing
+2026-07-08,Business Wire,,captcha failed,https://www.businesswire.com/contact-us,v6-filled-business-wire.png,,yes,yes,missing,yes,missing,missing,missing,missing,yes,yes,missing
+2026-07-08,PR.com,,manual confirmation,https://www.pr.com/contact,v6-filled-pr-com.png,v6-submitted-pr-com.png,missing,missing,yes,yes,yes,yes,missing,missing,yes,yes,missing

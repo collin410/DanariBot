@@ -1,0 +1,24 @@
+company,website,contact_page,status,has_form,notes
+Mammoth Web Solutions,https://mammothwebsolutions.com,https://supra.marketing/contact,found,yes,Matched: Get Started; forms:1; inputs:14; buttons:5; iframes:0
+MarketKeep,https://marketkeep.com,https://marketkeep.com/contact-us/,found,yes,Matched: Contact Us; forms:1; inputs:21; buttons:1; iframes:0
+Marketing Matters,https://marketingmatters.net,mailto:coleen@marketingmatters.net,email_only,no,Matched email link: Email Coleen
+Maverick Web Marketing,https://maverickwebmarketing.com,https://www.maverickwebmarketing.com/contact-us,found,yes,Matched: Contact Us; forms:1; inputs:1; buttons:2; iframes:5
+McKay Advertising + Activation,https://mckayadvertising.com,https://www.mckayadvertising.com/contact-us/,found,yes,Matched: Contact Us; forms:0; inputs:0; buttons:14; iframes:2
+MDG Advertising,https://www.mdgadvertising.com,https://www.mdgsolutions.com/contact/,found,yes,Matched: Contact; forms:1; inputs:19; buttons:11; iframes:0
+Media Components,https://mediacomponents.com,https://mediacomponents.com/contact-us/,found,yes,Matched: ; forms:0; inputs:6; buttons:24; iframes:4
+Media Giant Design,https://mediagiantdesign.com,https://www.mediagiantdesign.com/help-center/,found,yes,Matched: Contact Us; forms:1; inputs:4; buttons:1; iframes:0
+Media Mix Marketing,https://mediamixmarketing.com,,error,unknown,"page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mediamixmarketing.com/
+Call log:
+[2m  - navigating to ""https://mediamixmarketing.com/"", waiting until ""domcontentloaded""[22m
+"
+Mediagistic,https://www.mediagistic.com,,not found,no,
+Mercury New Media,https://www.mercurynewmedia.com,https://mercuryworks.com/contact-us,found,yes,Matched: Contact                  Contact Us; forms:3; inputs:35; buttons:19; iframes:2
+MESH Interactive Agency,https://meshinteractive.com,https://www.hugedomains.com/contact.cfm,found,yes,Matched: Contact us; forms:2; inputs:21; buttons:19; iframes:4
+Miami SEO Company,https://www.miamiseocompany.com,,not found,no,
+Miami SEO Nerdz,https://miamiseonerdz.com,https://miamiseonerdz.com/contact-us/,found,yes,Matched: Contact us; forms:1; inputs:9; buttons:1; iframes:1
+Mighty Fine Design Co.,https://mightyfinedesign.co,https://mightyfinedesign.co/contact-mighty-fine-co-creative-agency/,found,yes,Matched: Contact Us; forms:1; inputs:22; buttons:1; iframes:0
+Miller Ad Agency,https://milleradagency.com,https://milleradagency.com/contact/,found,yes,Matched: Work with Miller; forms:1; inputs:30; buttons:9; iframes:3
+MIR Digital Solutions,https://mirdigitalsolutions.com,https://mirdigitalsolutions.com/contact-us,found,yes,Matched: Contact Us; forms:2; inputs:13; buttons:3; iframes:4
+Momentum Consulting Corporation,https://www.momentumcc.com,https://www.cgi.com/us/en-us/contact,found,yes,Matched: Contact; forms:2; inputs:9; buttons:9; iframes:3
+MoreVisibility,https://www.morevisibility.com,https://www.morevisibility.com/contact-us/,found,yes,Matched: Contact; forms:3; inputs:101; buttons:30; iframes:5
+Moving Minds,https://movingminds.io,https://movingminds.io/about-fractional-marketing-agency/partners/,found,yes,Matched: MarTech Partners; forms:1; inputs:10; buttons:10; iframes:2

@@ -1,0 +1,1 @@
+Hi, Collin w/ Danari here (since 2009). We source direct PPC search traffic at low cost w/ granular targeting (zip, device, browser, hour). Easy panel — managed or self-serve. Might complement your campaigns. If we would run a free 10K click test on one of your client campaigns at no cost and no commitment, would that be worth a quick look? Thanks ~Collin

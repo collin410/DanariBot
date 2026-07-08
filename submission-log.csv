@@ -1,0 +1,239 @@
+date,company,website,contact_page,status,reason,filled_screenshot,submitted_screenshot,fields_report
+2026-07-07,Direct Online Marketing,https://www.directom.com,https://www.directom.com/contact-us/,error,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-07,Search Engines Marketer,https://searchenginesmarketer.com,https://searchenginesmarketer.com/contact/,error,"elementHandle.evaluate: Target page, context or browser has been closed",,,
+2026-07-07,LYFE Marketing,https://www.lyfemarketing.com,https://www.lyfemarketing.com/contact-us?utm_source=top_banner&utm_medium=website&utm_campaign=limited_availability,error,"page.screenshot: Target page, context or browser has been closed
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+",,,
+2026-07-07,White Shark Media,https://www.whitesharkmedia.com,https://www.whitesharkmedia.com/contact-us/,error,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-07,JumpFly,https://www.jumpfly.com,https://www.jumpfly.com/contact/,error,"elementHandle.evaluate: Target page, context or browser has been closed",,,
+2026-07-07,Black Propeller,https://www.blackpropeller.com,https://blackpropeller.com/contact/,error,"page.screenshot: Target page, context or browser has been closed
+Call log:
+[2m  - taking page screenshot[22m
+[2m  - waiting for fonts to load...[22m
+[2m  - fonts loaded[22m
+",,,
+2026-07-07,Logical Position,https://www.logicalposition.com,https://www.logicalposition.com/contact,error,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-07,The Media Captain,https://www.themediacaptain.com,https://www.themediacaptain.com/contact/,error,"page.goto: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - navigating to ""https://www.themediacaptain.com/contact/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-07,Top Growth Marketing,https://topgrowthmarketing.com,https://topgrowthmarketing.com/contact/,error,"elementHandle.evaluate: Target page, context or browser has been closed",,,
+2026-07-07,Direct Online Marketing,https://www.directom.com,https://www.directom.com/contact-us/,failed,no thank-you detected,smart-filled-direct-online-marketing.png,,✓ First Name: filled | ✓ Last Name: filled | ✓ Email: filled | ✓ Phone: filled | ✓ Company: filled | ✓ Website: filled | ✓ Message: filled | ✓ Email: filled
+2026-07-07,Search Engines Marketer,https://searchenginesmarketer.com,https://searchenginesmarketer.com/contact/,failed,no thank-you detected,smart-filled-search-engines-marketer.png,,✓ Company: filled | ✓ Website: filled | ✓ Email: filled | ✓ Phone: filled | ✗ Phone: failed | ✓ Email: filled | ✓ Dropdown: selected first option
+2026-07-07,LYFE Marketing,https://www.lyfemarketing.com,https://www.lyfemarketing.com/contact-us?utm_source=top_banner&utm_medium=website&utm_campaign=limited_availability,submitted,thank-you detected,smart-filled-lyfe-marketing.png,submitted-lyfe-marketing.png,
+2026-07-07,White Shark Media,https://www.whitesharkmedia.com,https://www.whitesharkmedia.com/contact-us/,submitted,thank-you detected,smart-filled-white-shark-media.png,submitted-white-shark-media.png,✓ Full Name: filled | ✓ Email: filled | ✓ Website: filled | ✓ Message: filled | ✓ Email: filled
+2026-07-07,JumpFly,https://www.jumpfly.com,https://www.jumpfly.com/contact/,submitted,thank-you detected,smart-filled-jumpfly.png,submitted-jumpfly.png,✓ First Name: filled | ✓ Last Name: filled | ✓ Phone: filled | ✓ Email: filled | ✓ Website: filled | ✓ Company: filled | ✓ Message: filled | ✗ First Name: failed | ✗ Last Name: failed | ✗ Phone: failed | ✗ Email: failed | ✗ Website: failed | ✗ Company: failed | ✗ Message: failed | ✗ First Name: failed | ✗ Last Name: failed | ✗ Phone: failed | ✗ Email: failed | ✗ Website: failed | ✗ Company: failed | ✗ Message: failed | ✗ First Name: failed | ✗ Last Name: failed | ✗ Phone: failed | ✗ Email: failed | ✗ Website: failed | ✗ Company: failed | ✗ Email: failed | ✗ Email: failed | ✗ First Name: failed | ✗ Last Name: failed | ✗ Phone: failed | ✗ Email: failed | ✗ Website: failed | ✗ Company: failed | ✗ Message: failed | ✗ First Name: failed | ✗ Last Name: failed | ✗ Phone: failed | ✗ Email: failed | ✗ Website: failed | ✗ Message: failed | ✗ Full Name: failed | ✗ Email: failed | ✗ Message: failed | ✓ Dropdown: selected first option | ✓ Dropdown: selected first option
+2026-07-07,Black Propeller,https://www.blackpropeller.com,https://blackpropeller.com/contact/,failed,no thank-you detected,smart-filled-black-propeller.png,,
+2026-07-07,Logical Position,https://www.logicalposition.com,https://www.logicalposition.com/contact,failed,no thank-you detected,smart-filled-logical-position.png,,✓ First Name: filled | ✓ Last Name: filled | ✓ Email: filled | ✓ Phone: filled | ✓ Website: filled
+2026-07-07,The Media Captain,https://www.themediacaptain.com,https://www.themediacaptain.com/contact/,submitted,thank-you detected,smart-filled-the-media-captain.png,submitted-the-media-captain.png,✓ First Name: filled | ✓ Last Name: filled | ✓ Company: filled | ✓ Job Title: filled | ✓ Email: filled | ✓ Phone: filled | ✓ Website: filled | ✗ Company: failed | ✗ Dropdown: failed
+2026-07-07,Top Growth Marketing,https://topgrowthmarketing.com,https://topgrowthmarketing.com/contact/,submitted,thank-you detected,smart-filled-top-growth-marketing.png,submitted-top-growth-marketing.png,✓ Full Name: filled | ✓ Email: filled | ✓ Phone: filled | ✓ Website: filled | ✓ Message: filled | ✓ Dropdown: selected first option
+2026-07-07,Drastic Digital,https://www.drasticdigital.com,https://www.drasticdigital.com/#contact,,website broken,v2-filled-drastic-digital.png,,
+2026-07-07,D&D SEO Services,https://dndseoservices.com,https://dndseoservices.com/contact-us/,,website broken,v2-filled-d-d-seo-services.png,,✓ Email | ✓ Phone | ✓ Company | ✓ Dropdown
+2026-07-07,The Digital Edge,https://www.thedigitaledge.com,https://www.thedigitaledge.com/get-in-touch/,,form would not submit,v2-filled-the-digital-edge.png,,
+2026-07-07,Digital Resource,https://www.yourdigitalresource.com,https://www.yourdigitalresource.com/contact-us,,form would not submit,v2-filled-digital-resource.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✗ First Name | ✗ Last Name | ✗ Email | ✗ Phone
+2026-07-07,Digital Silk,https://www.digitalsilk.com,https://www.digitalsilk.com/contact/,,form filled incorrectly,v2-filled-digital-silk.png,,✓ Company | ✓ Email | ✓ Phone | ✓ Message
+2026-07-07,DigiSphere Marketing,https://digispheremarketing.com,https://www.digispheremarketing.com/contact/,,form filled incorrectly,v2-filled-digisphere-marketing.png,,✓ Company | ✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Message | ✗ Company | ✗ First Name | ✗ Last Name | ✗ Email | ✗ Phone | ✗ Company | ✗ First Name | ✗ Last Name | ✗ Email | ✗ Phone
+2026-07-07,Digital Brew,https://digitalbrew.com,https://www.digitalbrew.com/contact-us/,,form filled incorrectly,v2-filled-digital-brew.png,,
+2026-07-07,Digital Space Marketing,https://www.digitalspacemarketing.com,https://digitalspacemarketing.com/contact-us/,,form filled incorrectly,v2-filled-digital-space-marketing.png,,✓ Email
+2026-07-07,Drastic Digital,https://www.drasticdigital.com,https://www.drasticdigital.com/#contact,,skipped for now,v2-filled-drastic-digital.png,,
+2026-07-07,D&D SEO Services,https://dndseoservices.com,https://dndseoservices.com/contact-us/,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-07,The Digital Edge,https://www.thedigitaledge.com,https://www.thedigitaledge.com/get-in-touch/,,skipped for now,v2-filled-the-digital-edge.png,,
+2026-07-07,Digital Resource,https://www.yourdigitalresource.com,https://www.yourdigitalresource.com/contact-us,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-07,Digital Silk,https://www.digitalsilk.com,https://www.digitalsilk.com/contact/,,manual confirmation,v2-filled-digital-silk.png,v2-submitted-digital-silk.png,✓ Company | ✓ Email | ✓ Phone | ✓ Message
+2026-07-07,DigiSphere Marketing,https://digispheremarketing.com,https://www.digispheremarketing.com/contact/,,manual confirmation,v2-filled-digisphere-marketing.png,v2-submitted-digisphere-marketing.png,✓ Company | ✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Message
+2026-07-07,Digital Brew,https://digitalbrew.com,https://www.digitalbrew.com/contact-us/,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-07,Digital Space Marketing,https://www.digitalspacemarketing.com,https://digitalspacemarketing.com/contact-us/,,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-08,HawkSEM,https://hawksem.com,https://hawksem.com/contact-us/,,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-08,Directive Consulting,https://directiveconsulting.com,https://directiveconsulting.com/verticals/industrial/,,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-08,Mammoth Web Solutions,https://mammothwebsolutions.com,https://supra.marketing/contact,,form would not submit,v2-filled-mammoth-web-solutions.png,,✓ Email | ✓ Email | ✓ Email | ✓ Dropdown
+2026-07-08,MarketKeep,https://marketkeep.com,https://marketkeep.com/contact-us/,,skipped for now,v2-filled-marketkeep.png,,✗ Message | ✓ Phone | ✓ Email | ✓ Website | ✓ Message
+2026-07-08,Maverick Web Marketing,https://maverickwebmarketing.com,https://www.maverickwebmarketing.com/contact-us,,skipped for now,v2-filled-maverick-web-marketing.png,,
+2026-07-08,McKay Advertising + Activation,https://mckayadvertising.com,https://www.mckayadvertising.com/contact-us/,,manual confirmation,v2-filled-mckay-advertising---activation.png,v2-submitted-mckay-advertising---activation.png,✓ Full Name | ✓ Phone | ✓ Company | ✓ Email | ✓ Message
+2026-07-08,MDG Advertising,https://www.mdgadvertising.com,https://www.mdgsolutions.com/contact/,,website broken,v2-filled-mdg-advertising.png,,✓ First Name | ✓ First Name | ✓ First Name | ✓ First Name | ✓ First Name | ✓ First Name | ✓ Dropdown
+2026-07-08,Media Components,https://mediacomponents.com,https://mediacomponents.com/contact-us/,,manual confirmation,v2-filled-media-components.png,v2-submitted-media-components.png,✓ Full Name | ✓ Phone | ✓ Email | ✓ Company | ✓ Message
+2026-07-08,Media Giant Design,https://mediagiantdesign.com,https://www.mediagiantdesign.com/help-center/,,website broken,v2-filled-media-giant-design.png,,✓ Email
+2026-07-08,Mercury New Media,https://www.mercurynewmedia.com,https://mercuryworks.com/contact-us,,website broken,v2-filled-mercury-new-media.png,,✗ Company | ✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Message
+2026-07-08,MESH Interactive Agency,https://meshinteractive.com,https://www.hugedomains.com/contact.cfm,,form would not submit,v2-filled-mesh-interactive-agency.png,,✓ Email | ✓ Phone | ✓ Message
+2026-07-08,Miami SEO Nerdz,https://miamiseonerdz.com,https://miamiseonerdz.com/contact-us/,,form would not submit,v2-filled-miami-seo-nerdz.png,,✓ Email | ✓ Website | ✓ Phone | ✓ Message | ✓ Dropdown
+2026-07-08,Mighty Fine Design Co.,https://mightyfinedesign.co,https://mightyfinedesign.co/contact-mighty-fine-co-creative-agency/,,form filled incorrectly,v2-filled-mighty-fine-design-co-.png,,✓ Full Name | ✓ Company | ✓ Email
+2026-07-08,Miller Ad Agency,https://milleradagency.com,https://milleradagency.com/contact/,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,MIR Digital Solutions,https://mirdigitalsolutions.com,https://mirdigitalsolutions.com/contact-us,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Momentum Consulting Corporation,https://www.momentumcc.com,https://www.cgi.com/us/en-us/contact,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,MoreVisibility,https://www.morevisibility.com,https://www.morevisibility.com/contact-us/,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Moving Minds,https://movingminds.io,https://movingminds.io/about-fractional-marketing-agency/partners/,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Mammoth Web Solutions,https://mammothwebsolutions.com,,,No valid same-domain contact page found,,,
+2026-07-08,MarketKeep,https://marketkeep.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Marketing Matters,https://marketingmatters.net,,,No valid same-domain contact page found,,,
+2026-07-08,Maverick Web Marketing,https://maverickwebmarketing.com,https://www.maverickwebmarketing.com/contact-us,,website broken or wrong contact page,v4-filled-maverick-web-marketing.png,,
+2026-07-08,McKay Advertising + Activation,https://mckayadvertising.com,https://www.mckayadvertising.com/contact-us/,,manual confirmation,v4-filled-mckay-advertising---activation.png,v4-submitted-mckay-advertising---activation.png,✓ Full Name | ✓ Phone | ✓ Company | ✓ Email | ✓ Message
+2026-07-08,MDG Advertising,https://www.mdgadvertising.com,,,No valid same-domain contact page found,,,
+2026-07-08,Media Components,https://mediacomponents.com,https://mediacomponents.com/contact-us/,,manual confirmation,v4-filled-media-components.png,v4-submitted-media-components.png,✓ Full Name | ✓ Phone | ✓ Email | ✓ Company | ✓ Message
+2026-07-08,Media Giant Design,https://mediagiantdesign.com,https://www.mediagiantdesign.com/help-center/,,form would not submit,v4-filled-media-giant-design.png,,✓ Email
+2026-07-08,Media Mix Marketing,https://mediamixmarketing.com,,,"page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mediamixmarketing.com/
+Call log:
+[2m  - navigating to ""https://mediamixmarketing.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Mediagistic,https://www.mediagistic.com,,,No valid same-domain contact page found,,,
+2026-07-08,Mercury New Media,https://www.mercurynewmedia.com,,,No valid same-domain contact page found,,,
+2026-07-08,MESH Interactive Agency,https://meshinteractive.com,,,No valid same-domain contact page found,,,
+2026-07-08,Miami SEO Company,https://www.miamiseocompany.com,,,No valid same-domain contact page found,,,
+2026-07-08,Miami SEO Nerdz,https://miamiseonerdz.com,https://miamiseonerdz.com/contact-us/,,skipped for now,v4-filled-miami-seo-nerdz.png,,✓ Email | ✓ Website | ✓ Phone | ✓ Message | ✓ Dropdown
+2026-07-08,Mighty Fine Design Co.,https://mightyfinedesign.co,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Miller Ad Agency,https://milleradagency.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,MIR Digital Solutions,https://mirdigitalsolutions.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Momentum Consulting Corporation,https://www.momentumcc.com,,,No valid same-domain contact page found,,,
+2026-07-08,MoreVisibility,https://www.morevisibility.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Moving Minds,https://movingminds.io,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Mammoth Web Solutions,https://mammothwebsolutions.com,,,No valid same-domain contact page found,,,
+2026-07-08,MarketKeep,https://marketkeep.com,https://marketkeep.com/contact-us/,,manual confirmation,v5-filled-marketkeep.png,v5-submitted-marketkeep.png,✓ Phone | ✓ Email | ✓ Website | ✓ Message
+2026-07-08,Marketing Matters,https://marketingmatters.net,,,No valid same-domain contact page found,,,
+2026-07-08,Maverick Web Marketing,https://maverickwebmarketing.com,https://www.maverickwebmarketing.com/contact-us,,form would not submit,v5-filled-maverick-web-marketing.png,,
+2026-07-08,Nextiny Marketing,https://www.nextinymarketing.com,https://www.nextinymarketing.com/contact,,captcha failed,v5-filled-nextiny-marketing.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Website | ✓ Message | ✓ Email | ✓ Dropdown
+2026-07-08,Next Horizon,https://www.nexthorizon.net,https://www.nexthorizon.net/get-in-touch/,,form filled incorrectly,v5-filled-next-horizon.png,,✓ Full Name | ✓ Phone | ✓ Email | ✓ Company | ✗ Email | ✗ Email | ✓ Dropdown
+2026-07-08,Neuelane,https://www.neuelane.com,https://neuelane.com/contact,,manual confirmation,v5-filled-neuelane.png,v5-submitted-neuelane.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Website | ✓ Message | ✓ Dropdown
+2026-07-08,Neighborhood Nerds,https://neighborhoodnerds.com,https://neighborhoodnerds.com/contact/,,form would not submit,v5-filled-neighborhood-nerds.png,,
+2026-07-08,Nika Digital Agency,https://nikadigitalagency.com,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://nikadigitalagency.com/
+Call log:
+[2m  - navigating to ""https://nikadigitalagency.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,NuKind Digital,https://nukinddigital.com,,,No valid same-domain contact page found,,,
+2026-07-08,Nubrand Marketing,https://nubrandmarketing.com,https://nubrandmarketing.com/contacts/,,form filled incorrectly,v5-filled-nubrand-marketing.png,,✓ Full Name | ✓ Email
+2026-07-08,NexGen Marketing,https://www.nexgenmarketing.com,,,No valid same-domain contact page found,,,
+2026-07-08,Nifty Marketing,https://niftymarketing.com,https://niftymarketing.com/contact/,,form would not submit,v5-filled-nifty-marketing.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✓ Website | ✓ Phone | ✓ Dropdown | ✓ Dropdown | ✗ Phone
+2026-07-08,North Star Inbound,https://northstarinbound.com,https://www.northstarinbound.com/contact/,,form would not submit,v5-filled-north-star-inbound.png,,✗ Email | ✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✗ Email | ✓ Email | ✓ Dropdown | ✓ Dropdown | ✗ Dropdown | ✗ Dropdown
+2026-07-08,Nextiny Marketing,https://www.nextinymarketing.com,https://www.nextinymarketing.com/contact,,website broken or wrong contact page,v6-filled-nextiny-marketing.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Website | ✓ Message | ✓ Email | ✓ Dropdown
+2026-07-08,Next Horizon,https://www.nexthorizon.net,https://www.nexthorizon.net/get-in-touch/,,manual confirmation,v6-filled-next-horizon.png,v6-submitted-next-horizon.png,
+2026-07-08,Neighborhood Nerds,https://neighborhoodnerds.com,https://neighborhoodnerds.com/contact/,,skipped for now,v6-filled-neighborhood-nerds.png,,
+2026-07-08,Nika Digital Agency,https://nikadigitalagency.com,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://nikadigitalagency.com/
+Call log:
+[2m  - navigating to ""https://nikadigitalagency.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Nubrand Marketing,https://nubrandmarketing.com,https://nubrandmarketing.com/contacts/,,manual confirmation,v6-filled-nubrand-marketing.png,v6-submitted-nubrand-marketing.png,✓ Full Name | ✓ Email | ✓ Website | ✓ Message
+2026-07-08,Nifty Marketing,https://niftymarketing.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,North Star Inbound,https://northstarinbound.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,5WPR,https://www.5wpr.com,https://www.5wpr.com/contactus/,,website broken or wrong contact page,v6-filled-5wpr.png,,✓ Email | ✓ Phone | ✓ Company | ✓ Job Title | ✓ Message | ✓ Website | ✓ Dropdown | ✓ Dropdown | ✓ Dropdown | ✓ Dropdown
+2026-07-08,BerlinRosen,https://www.berlinrosen.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Ruder Finn,https://www.ruderfinn.com,https://ruderfinn.com/contact/,,captcha failed,v6-filled-ruder-finn.png,,✓ Email | ✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✓ Job Title | ✓ Message | ✓ Dropdown
+2026-07-08,FINN Partners,https://www.finnpartners.com,https://www.finnpartners.com/contact-us/,,captcha failed,v6-filled-finn-partners.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Message | ✓ Phone | ✓ Dropdown | ✓ Dropdown | ✓ Email
+2026-07-08,Rubenstein Public Relations,https://www.rubensteinpr.com,https://www.rubensteinpr.com/contact/,,manual confirmation,v6-filled-rubenstein-public-relations.png,v6-submitted-rubenstein-public-relations.png,✓ Full Name | ✓ Phone | ✓ Email | ✓ Message | ✓ Email
+2026-07-08,Rubenstein,https://www.rubenstein.com,https://rubenstein.com/contact,,website broken or wrong contact page,v6-filled-rubenstein.png,,
+2026-07-08,DKC,https://www.dkcnews.com,https://dkcnews.com/contact/,,manual confirmation,v6-filled-dkc.png,v6-submitted-dkc.png,✓ First Name | ✓ Email | ✓ Company | ✓ Job Title | ✓ Website | ✗ Phone | ✓ Message
+2026-07-08,Kaplow Communications,https://www.kaplow.com,https://www.kaplow.com/contact,,form would not submit,v6-filled-kaplow-communications.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✓ Company | ✓ Message
+2026-07-08,MikeWorldWide,https://www.mww.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,KCSA Strategic Communications,https://www.kcsa.com,https://www.kcsa.com/contact/,,captcha failed,v6-filled-kcsa-strategic-communications.png,,✓ Last Name | ✓ Email | ✓ Message
+2026-07-08,Peppercomm,https://www.peppercomm.com,https://www.peppercomm.com/contact-us/,,manual confirmation,v6-filled-peppercomm.png,v6-submitted-peppercomm.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✓ Job Title | ✓ Message | ✓ Email
+2026-07-08,Channel V Media,https://www.channelvmedia.com,https://channelvmedia.com/contact/,,manual confirmation,v6-filled-channel-v-media.png,v6-submitted-channel-v-media.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Message
+2026-07-08,JConnelly,https://www.jconnelly.com,https://www.jconnelly.com/contact,,manual confirmation,v6-filled-jconnelly.png,v6-submitted-jconnelly.png,✓ Full Name | ✓ Email | ✓ Company | ✓ Message
+2026-07-08,SourceCode Communications,https://sourcecodecommunications.com,https://sourcecodecommunications.com/who-we-help/,,captcha failed,v6-filled-sourcecode-communications.png,,✓ Email
+2026-07-08,Crenshaw Communications,https://crenshawcomm.com,https://crenshawcomm.com/contact/,,form would not submit,v6-filled-crenshaw-communications.png,,
+2026-07-08,Stanton Public Relations & Marketing,https://stantonprm.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Prosek Partners,https://www.prosek.com,https://www.prosek.com/contact-us/,,manual confirmation,v6-filled-prosek-partners.png,v6-submitted-prosek-partners.png,✓ First Name | ✓ Company | ✓ Email | ✓ Phone | ✓ Message
+2026-07-08,Bospar,https://bospar.com,https://bospar.com/contact,,manual confirmation,v6-filled-bospar.png,v6-submitted-bospar.png,✓ Email | ✓ Company | ✓ Phone | ✓ Message | ✓ Email
+2026-07-08,Hotwire Global,https://www.hotwireglobal.com,https://www.hotwireglobal.com/contact/,,manual confirmation,v6-filled-hotwire-global.png,v6-submitted-hotwire-global.png,✓ First Name | ✓ Last Name | ✓ Job Title | ✓ Company | ✓ Email | ✓ Message | ✓ Dropdown | ✓ Dropdown
+2026-07-08,Zeno Group,https://www.zenogroup.com,https://www.zenogroup.com/contact,,form would not submit,v6-filled-zeno-group.png,,✓ First Name | ✓ Company | ✓ Last Name | ✓ Job Title | ✓ Email | ✓ Phone | ✓ Message | ✗ Email | ✓ Dropdown
+2026-07-08,Edelman,https://www.edelman.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Burson,https://www.bursonglobal.com,https://www.bursonglobal.com/contact,,form would not submit,v6-filled-burson.png,,✓ Website | ✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Job Title | ✓ Company
+2026-07-08,Hill & Knowlton,https://www.hillandknowlton.com,https://hillandknowlton.com/contact,,manual confirmation,v6-filled-hill---knowlton.png,v6-submitted-hill---knowlton.png,✓ Full Name | ✓ Email | ✓ Company | ✓ Message
+2026-07-08,FleishmanHillard,https://fleishmanhillard.com,https://fleishmanhillard.com/contact/,,manual confirmation,v6-filled-fleishmanhillard.png,v6-submitted-fleishmanhillard.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Message
+2026-07-08,Ogilvy PR,https://www.ogilvy.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,APCO Worldwide,https://apcoworldwide.com,https://apcoworldwide.com/#,,form filled incorrectly,v6-filled-apco-worldwide.png,,
+2026-07-08,FGS Global,https://fgsglobal.com,https://fgsglobal.com/contact-us,,form filled incorrectly,v6-filled-fgs-global.png,,
+2026-07-08,Joele Frank,https://www.joelefrank.com,https://www.joelefrank.com/contact-us,,manual confirmation,v6-filled-joele-frank.png,v6-submitted-joele-frank.png,✓ First Name | ✓ Last Name | ✓ Job Title | ✓ Company | ✓ Email | ✓ Message
+2026-07-08,Sloane & Company,https://www.sloanepr.com,https://sloanepr.com/capabilities,,form would not submit,v6-filled-sloane---company.png,,
+2026-07-08,Gladstone Place Partners,https://www.gladstoneplace.com,https://www.gladstoneplace.com/contact/,,captcha failed,v6-filled-gladstone-place-partners.png,,✓ First Name | ✓ Last Name | ✓ Company | ✓ Email
+2026-07-08,ICR,https://www.icrinc.com,https://icrinc.com/contact/,,manual confirmation,v6-filled-icr.png,v6-submitted-icr.png,✓ First Name | ✓ Last Name | ✓ Company | ✓ Email | ✓ Phone | ✓ Message | ✓ Email | ✓ Dropdown
+2026-07-08,Gasthalter & Co.,https://gasthalter.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,SKDK,https://skdknick.com,https://skdknick.com/contact/,,manual confirmation,v6-filled-skdk.png,v6-submitted-skdk.png,✓ First Name | ✓ Last Name | ✓ Phone | ✓ Email | ✓ Message
+2026-07-08,Global Strategy Group,https://globalstrategygroup.com,https://globalstrategygroup.com/get-in-touch/,,manual confirmation,v6-filled-global-strategy-group.png,v6-submitted-global-strategy-group.png,✓ Full Name | ✓ Company | ✓ Email | ✓ Phone | ✓ Message
+2026-07-08,Anat Gerstein,https://anatgerstein.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Marino,https://marinopr.com,https://marinopr.com/contact,,manual confirmation,v6-filled-marino.png,v6-submitted-marino.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Message
+2026-07-08,HeraldPR,https://heraldpr.com,,,"page.goto: net::ERR_CERT_DATE_INVALID at https://heraldpr.com/
+Call log:
+[2m  - navigating to ""https://heraldpr.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Goldman McCormick PR,https://goldmanmccormick.com,https://goldmanmccormick.com/contact/,,manual confirmation,v6-filled-goldman-mccormick-pr.png,v6-submitted-goldman-mccormick-pr.png,✓ First Name | ✓ Last Name | ✗ Message | ✓ Email | ✓ Message | ✓ Dropdown
+2026-07-08,AMP3 PR,https://www.amp3pr.com,https://amp3pr.com/contact-amp3-public-relations/,,manual confirmation,v6-filled-amp3-pr.png,v6-submitted-amp3-pr.png,✓ Full Name | ✓ Email | ✓ Website | ✓ Message
+2026-07-08,BPM-PR Firm,https://www.bpm-prfirm.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Beautiful Planning Marketing & PR,https://beautifulplanning.com,,,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-08,The Door,https://www.thedooronline.com,https://thedooronline.com/contact,,form would not submit,v6-filled-the-door.png,,
+2026-07-08,LaForce,https://www.laforce.nyc,https://laforce.nyc/contact/,,form would not submit,v6-filled-laforce.png,,
+2026-07-08,Factory PR,https://www.factorypr.com,https://www.factorypr.com/contact/,,manual confirmation,v6-filled-factory-pr.png,v6-submitted-factory-pr.png,
+2026-07-08,KCD,https://www.kcdworldwide.com,https://www.kcdworldwide.com/#,,form would not submit,v6-filled-kcd.png,,
+2026-07-08,Karla Otto,https://www.karlaotto.com,https://karlaotto.com/contacts,,form would not submit,v6-filled-karla-otto.png,,
+2026-07-08,The Krupp Group,https://www.kruppgroup.com,https://kruppgroup.com/pages/contact,,form would not submit,v6-filled-the-krupp-group.png,,✓ Full Name | ✓ Email | ✓ Phone | ✓ Company
+2026-07-08,Magrino,https://www.magrinopr.com,https://www.magrinopr.com/company/contact-magrino-pr/,,manual confirmation,v6-filled-magrino.png,v6-submitted-magrino.png,✓ Full Name | ✓ Email | ✓ Message | ✓ Full Name | ✓ Email | ✓ Phone | ✓ Message
+2026-07-08,Quinn PR,https://www.quinn.pr,https://quinn.pr/contact/,,form would not submit,v6-filled-quinn-pr.png,,
+2026-07-08,Lou Hammond Group,https://louhammond.com,https://louhammond.com/contact,,form would not submit,v6-filled-lou-hammond-group.png,,
+2026-07-08,LDPR,https://www.ldpr.com,https://www.ldpr.com/contactus,,form would not submit,v6-filled-ldpr.png,,
+2026-07-08,Baltz & Company,https://www.baltzco.com,https://www.baltzco.com/contact,,manual confirmation,v6-filled-baltz---company.png,v6-submitted-baltz---company.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Message | ✓ Message
+2026-07-08,EVINS Communications,https://www.evins.com,https://evins.com/contact/,,form would not submit,v6-filled-evins-communications.png,,
+2026-07-08,J Public Relations,https://www.jpublicrelations.com,https://jpublicrelations.com/contact-us/,,manual confirmation,v6-filled-j-public-relations.png,v6-submitted-j-public-relations.png,✗ Full Name | ✓ Email | ✓ Phone | ✗ Company | ✗ Website | ✓ Website | ✓ Message | ✓ First Name | ✓ Last Name | ✓ Company | ✓ Email | ✗ Dropdown
+2026-07-08,The Brandman Agency,https://brandmanagency.com,https://www.brandmanagency.com/contact,,website broken or wrong contact page,v6-filled-the-brandman-agency.png,,
+2026-07-08,Geoffrey Weill Associates,https://geoffreyweill.com,https://geoffreyweill.com/contact-us/,,manual confirmation,v6-filled-geoffrey-weill-associates.png,v6-submitted-geoffrey-weill-associates.png,✗ Company | ✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Message
+2026-07-08,Development Counsellors International,https://aboutdci.com,https://aboutdci.com/get-in-touch/,,form would not submit,v6-filled-development-counsellors-international.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✓ Message
+2026-07-08,Zapwater Communications,https://www.zapwater.com,https://www.zapwater.com/contact,,manual confirmation,v6-filled-zapwater-communications.png,v6-submitted-zapwater-communications.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Message | ✓ Message
+2026-07-08,Cognito Media,https://www.cognitomedia.com,https://cognitomedia.com/contact-us/,,form filled incorrectly,v6-filled-cognito-media.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✓ Phone | ✓ Message | ✓ Dropdown | ✓ Email | ✓ First Name | ✓ Last Name
+2026-07-08,Aspectus Group,https://www.aspectusgroup.com,https://www.aspectusgroup.com/contact,,captcha failed,v6-filled-aspectus-group.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Company | ✓ Message | ✓ Dropdown
+2026-07-08,Vested,https://fullyvested.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Articulate Communications,https://www.articulatecomms.com,https://www.articulatecomms.com/#contact,,manual confirmation,v6-filled-articulate-communications.png,v6-submitted-articulate-communications.png,✓ Full Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Message
+2026-07-08,Mission North,https://www.missionnorth.com,https://www.missionnorth.com/contact,,form would not submit,v6-filled-mission-north.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Job Title | ✓ Company | ✓ Message | ✓ Dropdown
+2026-07-08,Sparkpr,https://sparkpr.com,https://sparkpr.com/expertise/ai,,form would not submit,v6-filled-sparkpr.png,,
+2026-07-08,Walker Sands,https://www.walkersands.com,https://www.walkersands.com/contact/,,manual confirmation,v6-filled-walker-sands.png,v6-submitted-walker-sands.png,✓ First Name | ✓ Last Name | ✓ Company | ✓ Email | ✓ Website | ✓ Job Title | ✓ Phone | ✓ Message
+2026-07-08,Diffusion PR,https://diffusionpr.com,https://diffusionpr.com/contact/,,captcha failed,v6-filled-diffusion-pr.png,,✓ Email
+2026-07-08,PAN Communications,https://www.pancommunications.com,https://www.pancommunications.com/contact/,,captcha failed,v6-filled-pan-communications.png,,✓ First Name | ✓ Last Name | ✓ Company | ✓ Email | ✓ Message | ✓ Dropdown
+2026-07-08,Reputation Rhino,https://www.reputationrhino.com,https://www.reputationrhino.com/contact-us/,,captcha failed,v6-filled-reputation-rhino.png,,
+2026-07-08,Sure Oak,https://www.sureoak.com,https://sureoak.com/contact,,captcha failed,v6-filled-sure-oak.png,,
+2026-07-08,SEO Image,https://www.seoimage.com,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.seoimage.com/
+Call log:
+[2m  - navigating to ""https://www.seoimage.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Coinbound,https://coinbound.io,https://coinbound.io/contact/,,form would not submit,v6-filled-coinbound.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Website | ✓ Phone | ✓ Dropdown
+2026-07-08,Zerotrillion,https://zerotrillion.com,https://zerotrillion.com/contact/,,form would not submit,v6-filled-zerotrillion.png,,✓ Full Name | ✓ Email | ✓ Phone | ✓ Message
+2026-07-08,Bastion Agency,https://bastionagency.com,https://bastionagency.com/contact/,,form would not submit,v6-filled-bastion-agency.png,,✓ Email
+2026-07-08,PR Newswire,https://www.prnewswire.com,https://www.prnewswire.com/#mm-panel-contact,,form filled incorrectly,v6-filled-pr-newswire.png,,
+2026-07-08,Business Wire,https://www.businesswire.com,https://www.businesswire.com/contact-us,,captcha failed,v6-filled-business-wire.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Message | ✓ Dropdown
+2026-07-08,PR.com,https://www.pr.com,https://www.pr.com/contact,,manual confirmation,v6-filled-pr-com.png,v6-submitted-pr-com.png,✓ Full Name | ✓ Company | ✓ Email | ✓ Phone | ✓ Message | ✓ Dropdown
+2026-07-08,5WPR,https://www.5wpr.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,BerlinRosen,https://www.berlinrosen.com,,,"page.screenshot: Target page, context or browser has been closed",,,
+2026-07-08,Small Girls PR,https://www.smallgirlspr.com,https://www.smallgirlspr.com/contact,,website broken or wrong contact page,v7-filled-small-girls-pr.png,,
+2026-07-08,FischTank PR,https://www.fischtankpr.com,https://www.fischtankpr.com/contact/,,form would not submit,v7-filled-fischtank-pr.png,,✓ Full Name | ✓ Email | ✓ Message
+2026-07-08,JMG Public Relations,https://www.jmgpublicrelations.com,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.jmgpublicrelations.com/
+Call log:
+[2m  - navigating to ""https://www.jmgpublicrelations.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Formula Public Relations,https://www.formulapr.com,,,"page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.formulapr.com/
+Call log:
+[2m  - navigating to ""https://www.formulapr.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Benvenuti Public Relations,https://www.benvenutipublicrelations.com,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.benvenutipublicrelations.com/
+Call log:
+[2m  - navigating to ""https://www.benvenutipublicrelations.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Small Girls PR,https://www.smallgirlspr.com,,,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-08,FischTank PR,https://www.fischtankpr.com,,,"page.waitForTimeout: Target page, context or browser has been closed",,,
+2026-07-08,JMG Public Relations,https://www.jmgpublicrelations.com,https://jmgpublicrelations.com/contact-a-pr-expert,,website broken or wrong contact page,v7-filled-jmg-public-relations.png,,✓ First Name | ✓ Last Name | ✓ Email
+2026-07-08,Formula Public Relations,https://www.formulapr.com,,,"page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.formulapr.com/
+Call log:
+[2m  - navigating to ""https://www.formulapr.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Benvenuti Public Relations,https://www.benvenutipublicrelations.com,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.benvenutipublicrelations.com/
+Call log:
+[2m  - navigating to ""https://www.benvenutipublicrelations.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Nicholas & Lence Communications,https://nicholaslence.com,https://nicholaslence.com/contact/,,website broken or wrong contact page,v7-filled-nicholas---lence-communications.png,,
+2026-07-08,Gramercy Communications,https://www.gramercycommunications.com,,,"page.goto: Timeout 60000ms exceeded.
+Call log:
+[2m  - navigating to ""https://www.gramercycommunications.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,Indicate Media,https://www.indicatemedia.com,https://indicatemedia.com/contact,,manual confirmation,v7-filled-indicate-media.png,v7-submitted-indicate-media.png,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Company | ✓ Job Title | ✓ Message | ✓ Email | ✓ Dropdown
+2026-07-08,MST Creative PR,https://www.mstcreativepr.com,https://www.mstcreativepr.com/,,website broken or wrong contact page,v7-filled-mst-creative-pr.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Message
+2026-07-08,Blue Medium,https://www.bluemedium.com,https://bluemedium.com/news/friedman-benda-announces-new-paris-gallery-new-location-is-scheduled-to-open-in-early-2024/,,website broken or wrong contact page,v7-filled-blue-medium.png,,
+2026-07-08,Nicholas & Lence Communications,https://nicholaslence.com,https://nicholaslence.com/contact/,,website broken or wrong contact page,v7-1-filled-nicholas---lence-communications.png,,
+2026-07-08,Gramercy Communications,https://www.gramercycommunications.com,,,"page.goto: Timeout 60000ms exceeded.
+Call log:
+[2m  - navigating to ""https://www.gramercycommunications.com/"", waiting until ""domcontentloaded""[22m
+",,,
+2026-07-08,MST Creative PR,https://www.mstcreativepr.com,https://www.mstcreativepr.com/,,website broken or wrong contact page,v7-1-filled-mst-creative-pr.png,,✓ First Name | ✓ Last Name | ✓ Email | ✓ Phone | ✓ Message

@@ -1,0 +1,165 @@
+company,website,status,last_contacted,next_eligible,attempts,last_method,result,contact_name,email,linkedin,notes
+Mammoth Web Solutions,https://mammothwebsolutions.com,no_contact_page,,,3,contact_form,no_contact_page,,,,No valid same-domain contact page found
+MarketKeep,https://marketkeep.com,submitted,2026-07-08,2026-10-06,2,contact_form,submitted,,,,manual confirmation
+Marketing Matters,https://marketingmatters.net,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Maverick Web Marketing,https://maverickwebmarketing.com,submit_failed,,,2,contact_form,submit_failed,,,,form would not submit
+McKay Advertising + Activation,https://mckayadvertising.com,submitted,2026-07-08,2026-10-06,2,contact_form,submitted,,,,manual confirmation
+MDG Advertising,https://www.mdgadvertising.com,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Media Components,https://mediacomponents.com,submitted,2026-07-08,2026-10-06,2,contact_form,submitted,,,,manual confirmation
+Media Giant Design,https://mediagiantdesign.com,submit_failed,,,2,contact_form,submit_failed,,,,form would not submit
+Media Mix Marketing,https://mediamixmarketing.com,error,,,1,contact_form,error,,,,"page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://mediamixmarketing.com/
+Call log:
+[2m  - navigating to ""https://mediamixmarketing.com/"", waiting until ""domcontentloaded""[22m
+"
+Mediagistic,https://www.mediagistic.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Mercury New Media,https://www.mercurynewmedia.com,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
+MESH Interactive Agency,https://meshinteractive.com,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Miami SEO Company,https://www.miamiseocompany.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Miami SEO Nerdz,https://miamiseonerdz.com,skip,,,1,contact_form,skip,,,,skipped for now
+Mighty Fine Design Co.,https://mightyfinedesign.co,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Miller Ad Agency,https://milleradagency.com,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+MIR Digital Solutions,https://mirdigitalsolutions.com,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Momentum Consulting Corporation,https://www.momentumcc.com,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
+MoreVisibility,https://www.morevisibility.com,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Moving Minds,https://movingminds.io,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+HawkSEM,https://hawksem.com,,,,0,,,,,,
+Directive Consulting,https://directiveconsulting.com,,,,0,,,,,,
+Nextiny Marketing,https://www.nextinymarketing.com,site_broken,,,2,contact_form,site_broken,,,,website broken or wrong contact page
+Next Horizon,https://www.nexthorizon.net,submitted,2026-07-08,2026-10-06,2,contact_form,submitted,,,,manual confirmation
+Neuelane,https://www.neuelane.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Neighborhood Nerds,https://neighborhoodnerds.com,skip,,,1,contact_form,skip,,,,skipped for now
+Nika Digital Agency,https://nikadigitalagency.com,error,,,2,contact_form,error,,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://nikadigitalagency.com/
+Call log:
+[2m  - navigating to ""https://nikadigitalagency.com/"", waiting until ""domcontentloaded""[22m
+"
+NuKind Digital,https://nukinddigital.com,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Nubrand Marketing,https://nubrandmarketing.com,submitted,2026-07-08,2026-10-06,2,contact_form,submitted,,,,manual confirmation
+NexGen Marketing,https://www.nexgenmarketing.com,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Nifty Marketing,https://niftymarketing.com,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+North Star Inbound,https://northstarinbound.com,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+5WPR,https://www.5wpr.com,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+BerlinRosen,https://www.berlinrosen.com,error,,,2,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Ruder Finn,https://www.ruderfinn.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+FINN Partners,https://www.finnpartners.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+Rubenstein Public Relations,https://www.rubensteinpr.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Rubenstein,https://www.rubenstein.com,site_broken,,,1,contact_form,site_broken,,,,website broken or wrong contact page
+DKC,https://www.dkcnews.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Kaplow Communications,https://www.kaplow.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+MikeWorldWide,https://www.mww.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+KCSA Strategic Communications,https://www.kcsa.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+Peppercomm,https://www.peppercomm.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+M Booth,https://www.mbooth.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Hunter PR,https://www.hunterpr.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Channel V Media,https://www.channelvmedia.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+JConnelly,https://www.jconnelly.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+SourceCode Communications,https://sourcecodecommunications.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+Crenshaw Communications,https://crenshawcomm.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Stanton Public Relations & Marketing,https://stantonprm.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Makovsky,https://www.makovsky.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Prosek Partners,https://www.prosek.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Highwire PR,https://www.highwirepr.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Bospar,https://bospar.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Hotwire Global,https://www.hotwireglobal.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Zeno Group,https://www.zenogroup.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Weber Shandwick,https://www.webershandwick.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Edelman,https://www.edelman.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Burson,https://www.bursonglobal.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Hill & Knowlton,https://www.hillandknowlton.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+FleishmanHillard,https://fleishmanhillard.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Ogilvy PR,https://www.ogilvy.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+APCO Worldwide,https://apcoworldwide.com,fill_failed,,,1,contact_form,fill_failed,,,,form filled incorrectly
+FGS Global,https://fgsglobal.com,fill_failed,,,1,contact_form,fill_failed,,,,form filled incorrectly
+Joele Frank,https://www.joelefrank.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Sloane & Company,https://www.sloanepr.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Brunswick Group,https://www.brunswickgroup.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Kekst CNC,https://www.kekstcnc.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Gladstone Place Partners,https://www.gladstoneplace.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+ICR,https://www.icrinc.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Abernathy MacGregor,https://abmac.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Gasthalter & Co.,https://gasthalter.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+SKDK,https://skdknick.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Global Strategy Group,https://globalstrategygroup.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Tusk Strategies,https://www.tuskstrategies.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Anat Gerstein,https://anatgerstein.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Marino,https://marinopr.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Bevel PR,https://bevelpr.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+HeraldPR,https://heraldpr.com,error,,,1,contact_form,error,,,,"page.goto: net::ERR_CERT_DATE_INVALID at https://heraldpr.com/
+Call log:
+[2m  - navigating to ""https://heraldpr.com/"", waiting until ""domcontentloaded""[22m
+"
+RLM Public Relations,https://www.rlmpr.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Goldman McCormick PR,https://goldmanmccormick.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+AMP3 PR,https://www.amp3pr.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+BPM-PR Firm,https://www.bpm-prfirm.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Beautiful Planning Marketing & PR,https://beautifulplanning.com,error,,,1,contact_form,error,,,,"page.waitForTimeout: Target page, context or browser has been closed"
+The Door,https://www.thedooronline.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+SHADOW,https://www.weareshadow.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+PURPLE PR,https://purplepr.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+LaForce,https://www.laforce.nyc,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Factory PR,https://www.factorypr.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Bollare,https://www.bollare.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+KCD,https://www.kcdworldwide.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Karla Otto,https://www.karlaotto.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+The Krupp Group,https://www.kruppgroup.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Magrino,https://www.magrinopr.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Quinn PR,https://www.quinn.pr,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Lou Hammond Group,https://louhammond.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+PR Consulting,https://www.prconsulting.net,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Alison Brod Marketing + Communications,https://www.alisonbrodmc.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+LDPR,https://www.ldpr.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Hawkins International PR,https://hawkpr.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+CIIC PR,https://www.ciicpr.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Bullfrog + Baum,https://www.bullfrogandbaum.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Baltz & Company,https://www.baltzco.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Nike Communications,https://nikecomm.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+EVINS Communications,https://www.evins.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+J Public Relations,https://www.jpublicrelations.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+The Brandman Agency,https://brandmanagency.com,site_broken,,,1,contact_form,site_broken,,,,website broken or wrong contact page
+Geoffrey Weill Associates,https://geoffreyweill.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+DADA Goldberg,https://www.dadagoldberg.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Development Counsellors International,https://aboutdci.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Zapwater Communications,https://www.zapwater.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Cognito Media,https://www.cognitomedia.com,fill_failed,,,1,contact_form,fill_failed,,,,form filled incorrectly
+Aspectus Group,https://www.aspectusgroup.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+Vested,https://fullyvested.com,error,,,1,contact_form,error,,,,"page.screenshot: Target page, context or browser has been closed"
+Affect,https://www.affect.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Articulate Communications,https://www.articulatecomms.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Mission North,https://www.missionnorth.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Sparkpr,https://sparkpr.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Walker Sands,https://www.walkersands.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Diffusion PR,https://diffusionpr.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+PAN Communications,https://www.pancommunications.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+Reputation Rhino,https://www.reputationrhino.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+Sure Oak,https://www.sureoak.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+SEO Image,https://www.seoimage.com,error,,,1,contact_form,error,,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.seoimage.com/
+Call log:
+[2m  - navigating to ""https://www.seoimage.com/"", waiting until ""domcontentloaded""[22m
+"
+Coinbound,https://coinbound.io,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Fox Greenberg PR,https://www.foxgreenberg.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+Zerotrillion,https://zerotrillion.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+Bastion Agency,https://bastionagency.com,submit_failed,,,1,contact_form,submit_failed,,,,form would not submit
+PR Newswire,https://www.prnewswire.com,fill_failed,,,1,contact_form,fill_failed,,,,form filled incorrectly
+Business Wire,https://www.businesswire.com,captcha_failed,,,1,contact_form,captcha_failed,,,,captcha failed
+GlobeNewswire,https://www.globenewswire.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+ACCESSWIRE,https://www.accesswire.com,no_contact_page,,,1,contact_form,no_contact_page,,,,No valid same-domain contact page found
+PR.com,https://www.pr.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+Small Girls PR,https://www.smallgirlspr.com,error,,,2,contact_form,error,,,,"page.waitForTimeout: Target page, context or browser has been closed"
+FischTank PR,https://www.fischtankpr.com,error,,,2,contact_form,error,,,,"page.waitForTimeout: Target page, context or browser has been closed"
+JMG Public Relations,https://www.jmgpublicrelations.com,site_broken,,,2,contact_form,site_broken,,,,website broken or wrong contact page
+Formula Public Relations,https://www.formulapr.com,error,,,2,contact_form,error,,,,"page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.formulapr.com/
+Call log:
+[2m  - navigating to ""https://www.formulapr.com/"", waiting until ""domcontentloaded""[22m
+"
+Benvenuti Public Relations,https://www.benvenutipublicrelations.com,error,,,2,contact_form,error,,,,"page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.benvenutipublicrelations.com/
+Call log:
+[2m  - navigating to ""https://www.benvenutipublicrelations.com/"", waiting until ""domcontentloaded""[22m
+"
+Nicholas & Lence Communications,https://nicholaslence.com,site_broken,,,2,contact_form,site_broken,,,,website broken or wrong contact page
+Gramercy Communications,https://www.gramercycommunications.com,error,,,2,contact_form,error,,,,"page.goto: Timeout 60000ms exceeded.
+Call log:
+[2m  - navigating to ""https://www.gramercycommunications.com/"", waiting until ""domcontentloaded""[22m
+"
+Indicate Media,https://www.indicatemedia.com,submitted,2026-07-08,2026-10-06,1,contact_form,submitted,,,,manual confirmation
+MST Creative PR,https://www.mstcreativepr.com,site_broken,,,2,contact_form,site_broken,,,,website broken or wrong contact page
+Blue Medium,https://www.bluemedium.com,no_contact_page,,,2,contact_form,no_contact_page,,,,No valid same-domain contact page found
